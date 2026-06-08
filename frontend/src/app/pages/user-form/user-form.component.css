@@ -1,0 +1,36 @@
+.dashboard-wrapper {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+}
+
+.card-header {
+  background: linear-gradient(135deg, #4e73df 0%, #224abe 100%) !important;
+}
+
+.form-control-lg {
+  font-size: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 1.5px solid #d1d5db;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-control-lg:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.15);
+}
+
+.form-control-lg.is-invalid {
+  border-color: #dc3545;
+}
+
+.form-control-lg.is-invalid:focus {
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.15);
+}
+
+.invalid-feedback {
+  font-size: 0.85rem;
+}
+
+hr {
+  opacity: 0.15;
+}

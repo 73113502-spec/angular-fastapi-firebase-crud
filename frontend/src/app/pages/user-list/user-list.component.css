@@ -1,0 +1,32 @@
+.dashboard-wrapper {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+}
+
+.card {
+  overflow: hidden;
+}
+
+.card-header {
+  background: linear-gradient(135deg, #4e73df 0%, #224abe 100%) !important;
+}
+
+.table thead th {
+  background-color: #f8f9fc;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f0f2f8;
+}
+
+.btn-outline-primary {
+  border-width: 1.5px;
+}
+
+.btn-outline-danger {
+  border-width: 1.5px;
+}
